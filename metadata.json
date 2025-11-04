@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PDF Merger",
+  "description": "An application to merge two files (images or PDFs) into a single PDF document. Users can upload two files, and the app will combine them into one downloadable PDF.",
+  "requestFramePermissions": []
+}
